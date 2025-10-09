@@ -1,0 +1,4 @@
+# Ignore system junk
+*.log
+*.bak
+.cache/

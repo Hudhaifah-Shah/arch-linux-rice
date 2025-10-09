@@ -1,6 +1,7 @@
 # 🌙 My Linux Rice
 
-Minimal, fast, and purple.
+Minimal, fast, and unapologetically purple.  
+Built for flow, not benchmarks.
 
 ---
 
@@ -9,7 +10,6 @@ Minimal, fast, and purple.
 | Component | Details |
 |------------|----------|
 | **OS** | Arch Linux x86_64 |
-| **Host** | MacBookPro9,2 (1.0) |
 | **DE** | KDE Plasma 6.4.5 |
 | **WM** | KWin (Wayland) |
 | **Terminal** | Ghostty 1.1.3-arch1 |
@@ -26,8 +26,11 @@ Minimal, fast, and purple.
 ## 🖼 Gallery
 
 | | |
-|:-:|:-:|:-:|:-:|:-:|
-| ![desk1](~/Screenshots/Screenshot_20251008_214439.png) | ![desk2](~/Screenshots/Screenshot_20251008_214447.png) | ![desk3](~/Screenshots/Screenshot_20251008_214533.png) | ![desk4](~/Screenshots/Screenshot_20251008_214603.png) | ![desk5](~/Screenshots/Screenshot_20251008_214616.png) |  
+|:-:|:-:|
+| ![ssr1](./Screenshots/ssr1.png) | ![ssr2](./Screenshots/ssr2.png) |
+| ![ssr3](./Screenshots/ssr3.png) | ![ssr4](./Screenshots/ssr4.png) |
+| ![ssr5](./Screenshots/ssr5.png) |  |
+
 
 ---
 
@@ -35,5 +38,5 @@ Minimal, fast, and purple.
 
 - [Tela Circle Icons](https://store.kde.org/p/1359276)  
 - [Layan Dark Theme](https://github.com/vinceliuice/Layan-kde)  
-- Community scripts and dotfile wizards for endless inspiration.
+- Community rice makers for endless inspiration.
 
