@@ -144,8 +144,6 @@ if command -v fastfetch &>/dev/null; then
   fastfetch --logo ~/.config/fastfetch/nyarch-logo-small3.png
 fi
 export PATH="$HOME/.local/bin:$PATH"
-export SPOTIPY_CLIENT_ID="efdfb6277e6448a890da7e24bdbb8ff4"
-export SPOTIPY_CLIENT_SECRET="e13994fff2e8479f83bb4bca99be1acc"
 export NVM_DIR="$HOME/.nvm"
 source /usr/share/nvm/init-nvm.sh
 
@@ -175,3 +173,9 @@ function cmusadd() {
 
 export EDITOR="nvim"
 export VISUAL="nvim"
+
+# Load private environment variables
+if [ -f ~/.zshrc.local ]; then
+  source ~/.zshrc.local
+fi
+
