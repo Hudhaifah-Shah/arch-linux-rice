@@ -29,7 +29,7 @@ Built for flow, not benchmarks.
 |:-:|:-:|
 | ![ssr1](./Screenshots/ssr1.png) | ![ssr2](./Screenshots/ssr2.png) |
 | ![ssr3](./Screenshots/ssr3.png) | ![ssr4](./Screenshots/ssr4.png) |
-| ![ssr5](./Screenshots/ssr5.png) |  |
+| ![ssr5](./Screenshots/ssr5.png) | ![ssr6](./Screenshots/ssr6.png) |
 
 
 ---
