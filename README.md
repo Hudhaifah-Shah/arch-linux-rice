@@ -26,12 +26,8 @@ Minimal, fast, and purple.
 ## 🖼 Gallery
 
 | | |
-|:-:|:-:|
-| ![desk1](/home/hudhaifah/dotfiles/Screenshots/Screenshot_20251008_214439.png) | ![desk2](/home/hudhaifah/dotfiles/Screenshots/Screenshot_20251008_214447.png) | ![desk3](/home/hudhaifah/dotfiles/Screenshots/Screenshot_20251008_214533.png) | ![desk4](/home/hudhaifah/dotfiles/Screenshots/Screenshot_20251008_214603.png) | ![desk5](/home/hudhaifah/dotfiles/Screenshots/Screenshot_20251008_214616.png) |  
-
-
-
-*(Make sure the “Screenshots” folder is capitalized exactly the same in your repo.)*
+|:-:|:-:|:-:|:-:|:-:|
+| ![desk1](~/Screenshots/Screenshot_20251008_214439.png) | ![desk2](~/Screenshots/Screenshot_20251008_214447.png) | ![desk3](~/Screenshots/Screenshot_20251008_214533.png) | ![desk4](~/Screenshots/Screenshot_20251008_214603.png) | ![desk5](~/Screenshots/Screenshot_20251008_214616.png) |  
 
 ---
 
